@@ -1,0 +1,31 @@
+{
+  "version": "3.7.0-phase7",
+  "inline_home": 24,
+  "extra_home": 8,
+  "home_capacity": 32,
+  "shared_capacity": 40,
+  "shared_reserve": 0,
+  "table_rows": 41,
+  "extra_rows": 9,
+  "bank_last": 167424,
+  "column_count": 15,
+  "change_count": 342,
+  "offsets": {
+    "OFF_CURRENT_ACTIONS": 143360,
+    "OFF_ACTION_SECONDS": 144384,
+    "OFF_COL_1E400": 144640,
+    "OFF_SLOT_IDS": 143872,
+    "OFF_FACILITY_DEFS": 144896,
+    "OFF_FACILITY_STATES": 145408,
+    "OFF_COL_1E6A0": 145664,
+    "OFF_COL_1F0A0": 148992,
+    "OFF_COL_1F120": 149248,
+    "OFF_COL_1F320": 150016,
+    "OFF_COL_1F520": 150784,
+    "OFF_ACTION_CONTEXTS": 154112,
+    "OFF_SITE_GUIDS": 161536,
+    "OFF_COL_21720": 162304,
+    "OFF_COL_217A0": 162560
+  },
+  "digest": "593a690312cc2e60c3abc7518fe3471b0c72fe0e12810728d97e90f428a9d6c0"
+}
